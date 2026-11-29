@@ -10,7 +10,7 @@ object Dependencies {
     val decline               = "2.6.2"
     val disciplineMunit       = "2.0.0"
     val fs2                   = "3.11.0"
-    val fs2data               = "1.14.1"
+    val fs2data               = "1.15.0"
     val http4s                = "0.23.39"
     val http4sBlaze           = "0.23.18"
     val iron                  = "3.4.1"
