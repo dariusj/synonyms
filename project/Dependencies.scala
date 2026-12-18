@@ -12,7 +12,7 @@ object Dependencies {
     val fs2                   = "3.11.0"
     val fs2data               = "1.14.1"
     val http4s                = "0.23.39"
-    val http4sBlaze           = "0.23.18"
+    val http4sBlaze           = "0.23.19"
     val iron                  = "3.4.1"
     val log4cats              = "2.8.0"
     val logback               = "1.6.10"
