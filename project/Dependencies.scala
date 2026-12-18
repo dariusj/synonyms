@@ -17,7 +17,7 @@ object Dependencies {
     val log4cats              = "2.8.0"
     val logback               = "1.6.10"
     val monocle               = "3.3.0"
-    val munit                 = "1.3.6"
+    val munit                 = "1.3.7"
     val munitCatsEffect       = "2.2.1"
     val munitScalacheck       = "1.3.1"
     val scalaScraper          = "3.2.0"
